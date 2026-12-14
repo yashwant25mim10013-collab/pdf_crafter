@@ -1,0 +1,8 @@
+{
+  "name": "Remix Folio Studio",
+  "description": "All-in-one PDF editor and universal document creator for PDF, DOCX, Markdown, HTML, CSV tables, and plain text.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
